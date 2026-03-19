@@ -1,0 +1,18 @@
+{
+  "name": "doc-auto-gen",
+  "version": "1.0.0",
+  "description": "Automatically generate documentation for small files",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx --test src/**/*.test.ts"
+  },
+  "keywords": [
+    "docs",
+    "documentation",
+    "api-gen",
+    "readme",
+    "auto-doc"
+  ],
+  "license": "MIT"
+}
